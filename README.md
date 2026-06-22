@@ -34,5 +34,5 @@ Building independent projects across agentic document processing with privacy ro
 #### 📫 Get in touch
 
 - 🌐 Website — [markus-schmitt.com](https://markus-schmitt.com)
-- 💼 LinkedIn — [dein Profil-Link einsetzen](https://www.linkedin.com/in/)
+- 💼 LinkedIn — [Markus Schmitt](https://www.linkedin.com/in/dr-markus-schmitt-36434296/)
 - ✉️ kontakt@markus-schmitt.com
